@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T00:58+08:00",
+ "updated_at": "2026-12-20T05:13+08:00",
  "currency": "twd",
  "routes": [
   {
@@ -20,7 +20,7 @@
      13000
     ]
    },
-   "checked_at": "2026-12-19T05:55+08:00",
+   "checked_at": "2026-12-20T05:13+08:00",
    "source": "google",
    "offers": [
     {
@@ -80,6 +80,20 @@
      "preferred": false
     },
     {
+     "price": 10588,
+     "airline": "酷航",
+     "flight_number": "TR 866",
+     "destination_airport": "NRT",
+     "departure_at": "2027-07-29T06:45",
+     "return_at": "2027-08-05",
+     "transfers": 0,
+     "return_transfers": null,
+     "duration_min": 210,
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhowEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDTlJUcgcIARIDSE5EGjASCjIwMjctMDgtMDVqBwgBEgNOUlRqBwgBEgNITkRyBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
+     "source": "google",
+     "preferred": false
+    },
+    {
      "price": 10854,
      "airline": "台灣虎航",
      "flight_number": "IT 200",
@@ -89,20 +103,6 @@
      "transfers": 0,
      "return_transfers": null,
      "duration_min": 205,
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhowEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDTlJUcgcIARIDSE5EGjASCjIwMjctMDgtMDVqBwgBEgNOUlRqBwgBEgNITkRyBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
-     "source": "google",
-     "preferred": false
-    },
-    {
-     "price": 11306,
-     "airline": "酷航",
-     "flight_number": "TR 866",
-     "destination_airport": "NRT",
-     "departure_at": "2027-07-29T06:45",
-     "return_at": "2027-08-05",
-     "transfers": 0,
-     "return_transfers": null,
-     "duration_min": 210,
      "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhowEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDTlJUcgcIARIDSE5EGjASCjIwMjctMDgtMDVqBwgBEgNOUlRqBwgBEgNITkRyBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
      "source": "google",
      "preferred": false
@@ -1133,7 +1133,7 @@
      13000
     ]
    },
-   "checked_at": "2026-12-19T05:55+08:00",
+   "checked_at": "2026-12-20T05:13+08:00",
    "source": "google",
    "offers": [
     {
@@ -1479,7 +1479,7 @@
      16000
     ]
    },
-   "checked_at": "2026-12-19T05:55+08:00",
+   "checked_at": "2026-12-20T05:13+08:00",
    "source": "google",
    "offers": [
     {
@@ -1773,7 +1773,7 @@
      10500
     ]
    },
-   "checked_at": "2026-12-19T05:55+08:00",
+   "checked_at": "2026-12-20T05:13+08:00",
    "source": "google",
    "offers": [
     {
@@ -2220,7 +2220,7 @@
      13500
     ]
    },
-   "checked_at": "2026-12-19T05:55+08:00",
+   "checked_at": "2026-12-20T05:13+08:00",
    "source": "google",
    "offers": [
     {
@@ -2280,6 +2280,20 @@
      "preferred": false
     },
     {
+     "price": 15524,
+     "airline": "菲律賓航空",
+     "flight_number": "PR 895, PR 438",
+     "destination_airport": "NGO",
+     "departure_at": "2027-07-29T21:50",
+     "return_at": "2027-08-05",
+     "transfers": 1,
+     "return_transfers": null,
+     "duration_min": 800,
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhonEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDTkdPGicSCjIwMjctMDgtMDVqBwgBEgNOR09yBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
+     "source": "google",
+     "preferred": false
+    },
+    {
      "price": 15641,
      "airline": "中華航空",
      "flight_number": "CI 154",
@@ -2308,21 +2322,7 @@
      "preferred": false
     },
     {
-     "price": 20978,
-     "airline": "中華航空 / 日本航空",
-     "flight_number": "CI 104, JL 3087",
-     "destination_airport": "NGO",
-     "departure_at": "2027-07-29T12:10",
-     "return_at": "2027-08-05",
-     "transfers": 1,
-     "return_transfers": null,
-     "duration_min": 420,
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhonEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDTkdPGicSCjIwMjctMDgtMDVqBwgBEgNOR09yBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
-     "source": "google",
-     "preferred": false
-    },
-    {
-     "price": 22960,
+     "price": 25120,
      "airline": "星宇航空",
      "flight_number": "JX 838",
      "destination_airport": "NGO",
@@ -2537,17 +2537,17 @@
   }
  ],
  "api_usage": {
-  "checked_at": "2026-12-20T00:58+08:00",
+  "checked_at": "2026-12-20T05:13+08:00",
   "serpapi": {
    "plan_name": "Free Plan",
    "plan_renewal_date": "2027-01-18",
    "searches_per_month": 250,
-   "plan_searches_left": 242,
-   "this_month_usage": 8,
+   "plan_searches_left": 237,
+   "this_month_usage": 13,
    "extra_credits": 0,
    "account_rate_limit_per_hour": 250
   },
-  "serpapi_calls_this_run": 0,
+  "serpapi_calls_this_run": 5,
   "serpapi_planned_per_month": 188,
   "travelpayouts_calls_this_run": 72
  }
