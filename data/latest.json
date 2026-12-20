@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T01:17+08:00",
+ "updated_at": "2026-12-21T05:31+08:00",
  "currency": "twd",
  "routes": [
   {
@@ -2648,7 +2648,7 @@
   }
  ],
  "api_usage": {
-  "checked_at": "2026-12-21T01:17+08:00",
+  "checked_at": "2026-12-21T05:31+08:00",
   "serpapi": {
    "plan_name": "Free Plan",
    "plan_renewal_date": "2027-01-18",
@@ -2658,7 +2658,7 @@
    "extra_credits": 0,
    "account_rate_limit_per_hour": 250
   },
-  "serpapi_calls_this_run": 5,
+  "serpapi_calls_this_run": 0,
   "serpapi_planned_per_month": 188,
   "travelpayouts_calls_this_run": 72
  }
