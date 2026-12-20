@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:13+08:00",
+ "updated_at": "2026-12-20T12:53+08:00",
  "currency": "twd",
  "routes": [
   {
@@ -732,7 +732,7 @@
      11500
     ]
    },
-   "checked_at": "2026-12-19T13:04+08:00",
+   "checked_at": "2026-12-20T12:53+08:00",
    "source": "google",
    "offers": [
     {
@@ -820,20 +820,6 @@
      "preferred": false
     },
     {
-     "price": 15403,
-     "airline": "泰越捷航空",
-     "flight_number": "VZ 566",
-     "destination_airport": "KIX",
-     "departure_at": "2027-07-29T07:45",
-     "return_at": "2027-08-05",
-     "transfers": 0,
-     "return_transfers": null,
-     "duration_min": 160,
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhowEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDS0lYcgcIARIDSVRNGjASCjIwMjctMDgtMDVqBwgBEgNLSVhqBwgBEgNJVE1yBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
-     "source": "google",
-     "preferred": false
-    },
-    {
      "price": 15476,
      "airline": "中華航空",
      "flight_number": "CI 172",
@@ -867,6 +853,20 @@
      "flight_number": "CI 156",
      "destination_airport": "KIX",
      "departure_at": "2027-07-29T08:15",
+     "return_at": "2027-08-05",
+     "transfers": 0,
+     "return_transfers": null,
+     "duration_min": 165,
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhowEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDS0lYcgcIARIDSVRNGjASCjIwMjctMDgtMDVqBwgBEgNLSVhqBwgBEgNJVE1yBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
+     "source": "google",
+     "preferred": false
+    },
+    {
+     "price": 15916,
+     "airline": "中華航空",
+     "flight_number": "CI 152",
+     "destination_airport": "KIX",
+     "departure_at": "2027-07-29T09:05",
      "return_at": "2027-08-05",
      "transfers": 0,
      "return_transfers": null,
@@ -1345,6 +1345,18 @@
      "return_transfers": 0,
      "link": "https://www.aviasales.com/search/TPE1802FUK22021?t=IT18029544001802966100000135TPEFUK18032937001803300000000165FUKTPE_f4d1b9ff514fbb79168a9cdcd1559ab9_23952&search_date=15122026&expected_price_uuid=01a27958-d880-8040-65c7-e4f982fd5da8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FOofhO6uAAARvVjSR4GL3g&expected_price_source=share&expected_price_currency=twd&expected_price=9558",
      "preferred": false
+    },
+    {
+     "price": 10629,
+     "airline": "VZ",
+     "flight_number": "568",
+     "destination_airport": "FUK",
+     "departure_at": "2027-02-24T14:45:00+08:00",
+     "return_at": "2027-03-02T08:10:00+09:00",
+     "transfers": 1,
+     "return_transfers": 1,
+     "link": "https://www.aviasales.com/search/TPE2402FUK02031?t=UO18034803001803502500000310TPEOKAFUK18039750001804005900000575FUKHKGTPE_1a6d610d8cc749b471d32758934cdbed_26711&search_date=20122026&expected_price_uuid=01a291c6-7a8f-8040-65d5-53ecf905a4a1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pvwKSE8a5gpn1DptiQ_pig&expected_price_source=share&expected_price_currency=twd&expected_price=10629",
+     "preferred": false
     }
    ]
   },
@@ -1663,7 +1675,20 @@
    "label": "2027-03",
    "kind": "month",
    "target_price": 7000,
-   "offers": []
+   "offers": [
+    {
+     "price": 11765,
+     "airline": "TR",
+     "flight_number": "866",
+     "destination_airport": "CTS",
+     "departure_at": "2027-03-15T06:50:00+08:00",
+     "return_at": "2027-03-23T20:30:00+09:00",
+     "transfers": 1,
+     "return_transfers": 1,
+     "link": "https://www.aviasales.com/search/TPE1503SPK23031?t=TR18050934001805131500000575TPENRTCTS18058338001805901300001185CTSNRTTPE_6125921afb3eaba7aa2becf8cdc7fb7b_29567&search_date=20122026&expected_price_uuid=01a2911c-3a1d-8040-ae6c-be0e20f1625d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XCVaNnoQj_xmqtr0kD7N1w&expected_price_source=share&expected_price_currency=twd&expected_price=11765",
+     "preferred": false
+    }
+   ]
   },
   {
    "key": "TPE-SPK-2027-04",
@@ -2019,7 +2044,20 @@
    "label": "2027-04",
    "kind": "month",
    "target_price": 4500,
-   "offers": []
+   "offers": [
+    {
+     "price": 8309,
+     "airline": "VZ",
+     "flight_number": "568",
+     "destination_airport": "OKA",
+     "departure_at": "2027-04-01T14:55:00+08:00",
+     "return_at": "2027-04-04T08:10:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE0104OKA04041?t=MM18065913001806600000000085TPEOKA18068262001806828300000095OKATPE_ef61bdd773e69e0995dd0664c58b9101_20880&search_date=19122026&expected_price_uuid=01a29063-bf70-8030-2f8f-72d049d53344&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q678G3DtX4nlY5pm-zbdcg&expected_price_source=share&expected_price_currency=twd&expected_price=8309",
+     "preferred": false
+    }
+   ]
   },
   {
    "key": "TPE-OKA-2027-05",
@@ -2143,6 +2181,18 @@
    "kind": "month",
    "target_price": 4500,
    "offers": [
+    {
+     "price": 6007,
+     "airline": "MM",
+     "flight_number": "930",
+     "destination_airport": "OKA",
+     "departure_at": "2027-10-15T18:05:00+08:00",
+     "return_at": "2027-10-18T08:10:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE1510OKA18101?t=MM18236235001823633400000105TPEOKA18238470001823849100000095OKATPE_96919c6e30ae1b6ac48f3245f9345ab6_15097&search_date=19122026&expected_price_uuid=01a29088-2202-8031-65a0-e6ff2e87b736&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BHgVovoT5xuQgt8pNGExnQ&expected_price_source=share&expected_price_currency=twd&expected_price=6007",
+     "preferred": false
+    },
     {
      "price": 7422,
      "airline": "MM",
@@ -2537,17 +2587,17 @@
   }
  ],
  "api_usage": {
-  "checked_at": "2026-12-20T05:13+08:00",
+  "checked_at": "2026-12-20T12:53+08:00",
   "serpapi": {
    "plan_name": "Free Plan",
    "plan_renewal_date": "2027-01-18",
    "searches_per_month": 250,
-   "plan_searches_left": 237,
-   "this_month_usage": 13,
+   "plan_searches_left": 236,
+   "this_month_usage": 14,
    "extra_credits": 0,
    "account_rate_limit_per_hour": 250
   },
-  "serpapi_calls_this_run": 5,
+  "serpapi_calls_this_run": 1,
   "serpapi_planned_per_month": 188,
   "travelpayouts_calls_this_run": 72
  }
