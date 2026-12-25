@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T06:49+08:00",
+ "updated_at": "2026-12-25T13:54+08:00",
  "currency": "twd",
  "routes": [
   {
@@ -317,6 +317,18 @@
      "preferred": false
     },
     {
+     "price": 12275,
+     "airline": "JX",
+     "flight_number": "235",
+     "destination_airport": "NRT",
+     "departure_at": "2027-01-21T16:20:00+08:00",
+     "return_at": "2027-01-28T22:25:00+09:00",
+     "transfers": 1,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE2101TYO28011?t=HB18005484001800627000001250TPEHKGNRT18011751001801186200000245NRTTPE_e278022a8e39c3a40a252fcf1e1eb450_30503&search_date=25122026&expected_price_uuid=01a2aaaf-a0a3-8040-2221-f612a48d4eca&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9LFjpvI8heDskFsYulYYeQ&expected_price_source=share&expected_price_currency=twd&expected_price=12275",
+     "preferred": false
+    },
+    {
      "price": 13129,
      "airline": "UO",
      "flight_number": "111",
@@ -376,15 +388,15 @@
      "preferred": false
     },
     {
-     "price": 12445,
-     "airline": "GK",
-     "flight_number": "012",
+     "price": 11814,
+     "airline": "TR",
+     "flight_number": "874",
      "destination_airport": "NRT",
-     "departure_at": "2027-02-07T02:30:00+08:00",
-     "return_at": "2027-02-14T19:00:00+09:00",
+     "departure_at": "2027-02-07T14:25:00+08:00",
+     "return_at": "2027-02-13T05:00:00+09:00",
      "transfers": 0,
-     "return_transfers": 1,
-     "link": "https://www.aviasales.com/search/TPE0702TYO14021?t=GK18019674001801982100000185TPENRT18026316001802681700000895NRTOKATPE_5780bf1bfcbbf94fc44ac7e947a1eef0_31387&search_date=18122026&expected_price_uuid=01a287a5-33d6-8040-a035-f9ee20d4511c&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kRjrni3BMYZP0SaL3Ey_RA&expected_price_source=share&expected_price_currency=twd&expected_price=12445",
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE0702TYO13021?t=IT18020103001802025000000185TPENRT18024948001802505300000235HNDTPE_b1bd49862c48231e950b5d792260afe5_29359&search_date=25122026&expected_price_uuid=01a2ab78-f354-8040-60be-de3d8c22ce36&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Zxo8mDWjaH3ubRUNhDu4hg&expected_price_source=share&expected_price_currency=twd&expected_price=11814",
      "preferred": false
     },
     {
@@ -482,7 +494,7 @@
      "preferred": false
     },
     {
-     "price": 9840,
+     "price": 9969,
      "airline": "IT",
      "flight_number": "700",
      "destination_airport": "NRT",
@@ -490,7 +502,7 @@
      "return_at": "2027-04-12T05:25:00+09:00",
      "transfers": 0,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE0804TYO12041?t=IT18071982001807214100000205TPENRT18075075001807516800000215HNDTPE_03e7e36aabbdf71dba4ed9e6a5ac5360_24541&search_date=22122026&expected_price_uuid=01a29b4f-18ce-8030-692f-be9c2cb30886&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=716wjezESZvCNJw60PLAag&expected_price_source=share&expected_price_currency=twd&expected_price=9840",
+     "link": "https://www.aviasales.com/search/TPE0804TYO12041?t=IT18071982001807214100000205TPENRT18075075001807516800000215HNDTPE_03e7e36aabbdf71dba4ed9e6a5ac5360_24774&search_date=25122026&expected_price_uuid=01a2ab8a-37f0-8030-a968-e500e6cd8265&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=716wjezESZvCNJw60PLAag&expected_price_source=share&expected_price_currency=twd&expected_price=9969",
      "preferred": false
     },
     {
@@ -635,6 +647,18 @@
    "target_price": 6000,
    "offers": [
     {
+     "price": 9780,
+     "airline": "SL",
+     "flight_number": "394",
+     "destination_airport": "NRT",
+     "departure_at": "2027-07-16T12:10:00+08:00",
+     "return_at": "2027-07-23T05:25:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE1607TYO23071?t=IT18157398001815754800000190TPENRT18163203001816329600000215HNDTPE_3140197a16a2b6685b4303c56f9986c9_24303&search_date=25122026&expected_price_uuid=01a2ab31-0de7-8040-ad93-cf0e74f715f9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hDBCfm2b7xeBzVPss9BkSg&expected_price_source=share&expected_price_currency=twd&expected_price=9780",
+     "preferred": false
+    },
+    {
      "price": 9889,
      "airline": "IT",
      "flight_number": "216",
@@ -644,6 +668,18 @@
      "transfers": 0,
      "return_transfers": 0,
      "link": "https://www.aviasales.com/search/TPE2807TYO03081?t=IT18167334001816748700000195TPEHND18172707001817280000000215HNDTPE_5c7a25dd38fe6f26aa61a540f319e9b7_24729&search_date=23122026&expected_price_uuid=01a2a374-a098-8040-af29-8816d84c3f31&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fCFKKtYrv-PzXPJ_qfrTbA&expected_price_source=share&expected_price_currency=twd&expected_price=9889",
+     "preferred": false
+    },
+    {
+     "price": 10165,
+     "airline": "IT",
+     "flight_number": "202",
+     "destination_airport": "NRT",
+     "departure_at": "2027-07-17T14:25:00+08:00",
+     "return_at": "2027-07-23T05:25:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE1707TYO23071?t=IT18158343001815849300000190TPENRT18163203001816329600000215HNDTPE_4423726239d4695978c299a13c7d35bd_25260&search_date=25122026&expected_price_uuid=01a2ab2b-24c4-8040-a94c-369a2fe59648&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Pcec73rpeA9YDI4m0Pv-rw&expected_price_source=share&expected_price_currency=twd&expected_price=10165",
      "preferred": false
     },
     {
@@ -785,6 +821,18 @@
    "kind": "month",
    "target_price": 6000,
    "offers": [
+    {
+     "price": 13954,
+     "airline": "PR",
+     "flight_number": "895",
+     "destination_airport": "HND",
+     "departure_at": "2027-12-14T21:00:00+08:00",
+     "return_at": "2027-12-21T01:15:00+09:00",
+     "transfers": 1,
+     "return_transfers": 1,
+     "link": "https://www.aviasales.com/search/TPE1412TYO21121?t=PR18288180001828878000000940TPEMNLHND18293517001829378400000505HNDMNLTPE_90b4210e53b2d67b321d8d84dc9a72c6_34675&search_date=25122026&expected_price_uuid=01a2aafa-2494-8040-a796-872c0c5ccf02&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=WWmJHsyQRNbw6x2mLNPwnw&expected_price_source=share&expected_price_currency=twd&expected_price=13954",
+     "preferred": false
+    },
     {
      "price": 14615,
      "airline": "BR",
@@ -1201,6 +1249,18 @@
      "return_transfers": 0,
      "link": "https://www.aviasales.com/search/TPE0104OSA08041?t=MM18065379001806579600000635TPEICNKIX18071706001807178100000185KIXTPE_a1ae90ffecb404b513121700c637211b_25738&search_date=22122026&expected_price_uuid=01a29c5a-a512-8040-63e6-c5bbae47961c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Us6yJ6PSMcKbcQljU-WnIQ&expected_price_source=share&expected_price_currency=twd&expected_price=10302",
      "preferred": false
+    },
+    {
+     "price": 11375,
+     "airline": "LJ",
+     "flight_number": "174",
+     "destination_airport": "KIX",
+     "departure_at": "2027-04-01T00:05:00+08:00",
+     "return_at": "2027-04-04T07:50:00+09:00",
+     "transfers": 1,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE0104OSA04041?t=MM18065379001806579600000635TPEICNKIX18068250001806832500000185KIXTPE_7dfb59b1dcc083b0846f24345f14d455_28268&search_date=25122026&expected_price_uuid=01a2ab14-e138-8030-2630-9786c6808f46&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Yh4J0aK1eNlDmtXhbYN1kQ&expected_price_source=share&expected_price_currency=twd&expected_price=11375",
+     "preferred": false
     }
    ]
   },
@@ -1270,7 +1330,20 @@
    "label": "2027-07",
    "kind": "month",
    "target_price": 6000,
-   "offers": []
+   "offers": [
+    {
+     "price": 9367,
+     "airline": "MM",
+     "flight_number": "28",
+     "destination_airport": "KIX",
+     "departure_at": "2027-07-01T18:15:00+08:00",
+     "return_at": "2027-07-04T07:55:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE0107OSA04071?t=MM18144657001814479200000165TPEKIX18146877001814694900000180KIXTPE_de7232660ba0e41a09f52f118b17cd26_23278&search_date=25122026&expected_price_uuid=01a2ab1a-7276-8031-6eb7-9ccc560e98a2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bYXLmH7KlBZdrVujnbLzAA&expected_price_source=share&expected_price_currency=twd&expected_price=9367",
+     "preferred": false
+    }
+   ]
   },
   {
    "key": "TPE-OSA-2027-08",
@@ -1280,7 +1353,20 @@
    "label": "2027-08",
    "kind": "month",
    "target_price": 6000,
-   "offers": []
+   "offers": [
+    {
+     "price": 8945,
+     "airline": "IT",
+     "flight_number": "212",
+     "destination_airport": "KIX",
+     "departure_at": "2027-08-01T14:15:00+08:00",
+     "return_at": "2027-08-04T07:55:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE0108OSA04081?t=MM18171297001817143200000165TPEKIX18173661001817373300000180KIXTPE_abd06cd838a98312f0289098a57d4610_22228&search_date=25122026&expected_price_uuid=01a2ab19-fd50-8030-aefc-231cd9c3244f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rvy3bhiaCjUsOLpIgYZRfQ&expected_price_source=share&expected_price_currency=twd&expected_price=8945",
+     "preferred": false
+    }
+   ]
   },
   {
    "key": "TPE-OSA-2027-09",
@@ -1300,7 +1386,20 @@
    "label": "2027-10",
    "kind": "month",
    "target_price": 6000,
-   "offers": []
+   "offers": [
+    {
+     "price": 12702,
+     "airline": "IT",
+     "flight_number": "212",
+     "destination_airport": "KIX",
+     "departure_at": "2027-10-29T16:25:00+08:00",
+     "return_at": "2027-11-01T12:55:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE2910OSA01111?t=BR18248271001824840900000170TPEKIX18250737001825081500000190KIXTPE_f89cf2d5474b63f04b1cff65cb2fd427_31564&search_date=25122026&expected_price_uuid=01a2ab15-4fdf-8031-6d1f-79309c2a18e9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MXnYXGg8sgnpHne-qoRCwA&expected_price_source=share&expected_price_currency=twd&expected_price=12702",
+     "preferred": false
+    }
+   ]
   },
   {
    "key": "TPE-OSA-2027-11",
@@ -1517,6 +1616,18 @@
      "transfers": 0,
      "return_transfers": 0,
      "link": "https://www.aviasales.com/search/TPE0501FUK10011?t=IT17991495001799161800000145TPEFUK17995785001799584800000165FUKTPE_6b4066e29d1242d831a052159d9e59f9_18637&search_date=21122026&expected_price_uuid=01a29896-c7ae-8040-6dcd-b5f182a96706&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QJa1nXFdzbCqA72Oho8wg&expected_price_source=share&expected_price_currency=twd&expected_price=7398",
+     "preferred": false
+    },
+    {
+     "price": 8879,
+     "airline": "IT",
+     "flight_number": "232",
+     "destination_airport": "FUK",
+     "departure_at": "2027-01-18T18:20:00+08:00",
+     "return_at": "2027-01-22T14:00:00+09:00",
+     "transfers": 1,
+     "return_transfers": 1,
+     "link": "https://www.aviasales.com/search/TPE1801FUK22011?t=MM18002964001800363600001060TPEOKAFUK18006264001800699600001280FUKOKATPE_192c007ae0be97af448f59a345b83d84_22065&search_date=25122026&expected_price_uuid=01a2ab4b-436d-8040-a1e7-087d5fa7c016&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I6ZC9MQm0t7QjvIaWePseg&expected_price_source=share&expected_price_currency=twd&expected_price=8879",
      "preferred": false
     }
    ]
@@ -2182,6 +2293,18 @@
    "target_price": 4500,
    "offers": [
     {
+     "price": 5184,
+     "airline": "IT",
+     "flight_number": "232",
+     "destination_airport": "OKA",
+     "departure_at": "2027-02-15T18:20:00+08:00",
+     "return_at": "2027-02-19T08:15:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE1502OKA19021?t=MM18027156001802724000000080TPEOKA18030249001803027300000100OKATPE_caa46938fa36e74b61587d7221870d9e_12881&search_date=25122026&expected_price_uuid=01a2ab74-38d6-8040-6329-3353373a51e0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cwy9LaFKJsOQh4LzJfSuOg&expected_price_source=share&expected_price_currency=twd&expected_price=5184",
+     "preferred": false
+    },
+    {
      "price": 7238,
      "airline": "IT",
      "flight_number": "232",
@@ -2733,7 +2856,7 @@
   }
  ],
  "api_usage": {
-  "checked_at": "2026-12-25T06:49+08:00",
+  "checked_at": "2026-12-25T13:54+08:00",
   "serpapi": {
    "plan_name": "Free Plan",
    "plan_renewal_date": "2027-01-18",
