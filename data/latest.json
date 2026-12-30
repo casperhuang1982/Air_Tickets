@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T14:12+08:00",
+ "updated_at": "2026-12-30T22:15+08:00",
  "currency": "twd",
  "routes": [
   {
@@ -13,18 +13,18 @@
    "depart": "2027-07-29",
    "return": "2027-08-05",
    "insights": {
-    "lowest": 9575,
+    "lowest": 9586,
     "level": "typical",
     "typical_range": [
      9400,
      13000
     ]
    },
-   "checked_at": "2026-12-29T22:57+08:00",
+   "checked_at": "2026-12-30T22:15+08:00",
    "source": "google",
    "offers": [
     {
-     "price": 9575,
+     "price": 9586,
      "airline": "泰國獅航",
      "flight_number": "SL 394",
      "destination_airport": "NRT",
@@ -38,7 +38,7 @@
      "preferred": false
     },
     {
-     "price": 9681,
+     "price": 9696,
      "airline": "酷航",
      "flight_number": "TR 874",
      "destination_airport": "NRT",
@@ -47,20 +47,6 @@
      "transfers": 0,
      "return_transfers": null,
      "duration_min": 210,
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhowEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDTlJUcgcIARIDSE5EGjASCjIwMjctMDgtMDVqBwgBEgNOUlRqBwgBEgNITkRyBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
-     "source": "google",
-     "preferred": false
-    },
-    {
-     "price": 9812,
-     "airline": "台灣虎航",
-     "flight_number": "IT 700",
-     "destination_airport": "NRT",
-     "departure_at": "2027-07-29T15:30",
-     "return_at": "2027-08-05",
-     "transfers": 0,
-     "return_transfers": null,
-     "duration_min": 205,
      "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhowEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDTlJUcgcIARIDSE5EGjASCjIwMjctMDgtMDVqBwgBEgNOUlRqBwgBEgNITkRyBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
      "source": "google",
      "preferred": false
@@ -80,7 +66,21 @@
      "preferred": false
     },
     {
-     "price": 10546,
+     "price": 10327,
+     "airline": "台灣虎航",
+     "flight_number": "IT 700",
+     "destination_airport": "NRT",
+     "departure_at": "2027-07-29T15:30",
+     "return_at": "2027-08-05",
+     "transfers": 0,
+     "return_transfers": null,
+     "duration_min": 205,
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhowEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDTlJUcgcIARIDSE5EGjASCjIwMjctMDgtMDVqBwgBEgNOUlRqBwgBEgNITkRyBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
+     "source": "google",
+     "preferred": false
+    },
+    {
+     "price": 10561,
      "airline": "酷航",
      "flight_number": "TR 866",
      "destination_airport": "NRT",
@@ -94,7 +94,7 @@
      "preferred": false
     },
     {
-     "price": 10812,
+     "price": 10827,
      "airline": "台灣虎航",
      "flight_number": "IT 200",
      "destination_airport": "NRT",
@@ -108,7 +108,7 @@
      "preferred": false
     },
     {
-     "price": 12043,
+     "price": 12058,
      "airline": "樂桃航空",
      "flight_number": "MM 620",
      "destination_airport": "NRT",
@@ -122,7 +122,7 @@
      "preferred": false
     },
     {
-     "price": 12043,
+     "price": 12058,
      "airline": "樂桃航空",
      "flight_number": "MM 626",
      "destination_airport": "NRT",
@@ -136,7 +136,7 @@
      "preferred": false
     },
     {
-     "price": 14777,
+     "price": 14796,
      "airline": "中華航空",
      "flight_number": "CI 108",
      "destination_airport": "NRT",
@@ -150,7 +150,7 @@
      "preferred": false
     },
     {
-     "price": 14777,
+     "price": 14796,
      "airline": "星宇航空",
      "flight_number": "JX 804",
      "destination_airport": "NRT",
@@ -164,7 +164,7 @@
      "preferred": false
     },
     {
-     "price": 14851,
+     "price": 14870,
      "airline": "長榮航空",
      "flight_number": "BR 196",
      "destination_airport": "NRT",
@@ -178,7 +178,7 @@
      "preferred": true
     },
     {
-     "price": 15796,
+     "price": 15815,
      "airline": "長榮航空",
      "flight_number": "BR 184",
      "destination_airport": "NRT",
@@ -192,7 +192,7 @@
      "preferred": true
     },
     {
-     "price": 15796,
+     "price": 15815,
      "airline": "長榮航空",
      "flight_number": "BR 198",
      "destination_airport": "NRT",
@@ -206,7 +206,7 @@
      "preferred": true
     },
     {
-     "price": 18142,
+     "price": 18146,
      "airline": "長榮航空",
      "flight_number": "BR 190",
      "destination_airport": "HND",
@@ -220,7 +220,7 @@
      "preferred": true
     },
     {
-     "price": 18628,
+     "price": 18632,
      "airline": "長榮航空",
      "flight_number": "BR 192",
      "destination_airport": "HND",
@@ -281,15 +281,15 @@
      "preferred": false
     },
     {
-     "price": 12071,
-     "airline": "GK",
-     "flight_number": "014",
+     "price": 12166,
+     "airline": "JX",
+     "flight_number": "235",
      "destination_airport": "NRT",
-     "departure_at": "2027-01-27T12:50:00+08:00",
-     "return_at": "2027-02-02T08:30:00+09:00",
-     "transfers": 0,
+     "departure_at": "2027-01-21T16:20:00+08:00",
+     "return_at": "2027-01-26T05:00:00+09:00",
+     "transfers": 1,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE2701TYO02021?t=GK18010542001801068900000185TPENRT18015570001801569000000260NRTTPE_48b81851bac9c62e7dd2effe90cd1fa5_30176&search_date=23122026&expected_price_uuid=01a2a1d8-a440-8040-6a23-7e1b6596e46f&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W6PNhMkCNmbP7hH2b84Ifg&expected_price_source=share&expected_price_currency=twd&expected_price=12071",
+     "link": "https://www.aviasales.com/search/TPE2101TYO26011?t=HB18005484001800627000001250TPEHKGNRT18009396001800950100000235HNDTPE_f3ff3c65b4eeaec20c1f4143fc04deed_30323&search_date=30122026&expected_price_uuid=01a2c6cc-1937-8040-ab1f-1f47f54c3ab8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=knsdY8wzvAV_umpl9JtfLg&expected_price_source=share&expected_price_currency=twd&expected_price=12166",
      "preferred": false
     },
     {
@@ -305,27 +305,15 @@
      "preferred": false
     },
     {
-     "price": 13129,
+     "price": 13302,
      "airline": "UO",
-     "flight_number": "111",
+     "flight_number": "117",
      "destination_airport": "HND",
-     "departure_at": "2027-01-29T13:55:00+08:00",
-     "return_at": "2027-02-03T08:15:00+09:00",
-     "transfers": 1,
-     "return_transfers": 1,
-     "link": "https://www.aviasales.com/search/TPE2901TYO03021?t=UO18012309001801262700000470TPEHKGHND18016425001801673100000570NRTHKGTPE_823a80652e3eaeaf1927f380cbdddbff_32822&search_date=23122026&expected_price_uuid=01a2a1d5-4786-8040-6c87-58387453e00c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=re5clLSgEmlgLUVtf-keaw&expected_price_source=share&expected_price_currency=twd&expected_price=13129",
-     "preferred": false
-    },
-    {
-     "price": 13620,
-     "airline": "MF",
-     "flight_number": "882",
-     "destination_airport": "NRT",
-     "departure_at": "2027-01-23T19:45:00+08:00",
+     "departure_at": "2027-01-23T21:15:00+08:00",
      "return_at": "2027-01-31T19:45:00+09:00",
      "transfers": 1,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE2301TYO31011?t=TR18007335001800798300001020TSAXMNNRT18014247001801436100000250NRTTPE_f620d4bdc5a2f549b987add3c8103fe0_33839&search_date=29122026&expected_price_uuid=01a2c1e0-48fd-8040-adbd-c2b77a35d7d1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gVbZC6VM9umwFnvaAF0IsQ&expected_price_source=share&expected_price_currency=twd&expected_price=13620",
+     "link": "https://www.aviasales.com/search/TPE2301TYO31011?t=TR18007389001800837900001590TPEHKGHND18014247001801436100000250NRTTPE_530dd39088d6eedff6fa953d4b02f3d8_32951&search_date=30122026&expected_price_uuid=01a2c678-1c37-8040-6a19-8b1cc8a0ea58&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TOBrWjD84fV1P6KG7xHkNw&expected_price_source=share&expected_price_currency=twd&expected_price=13302",
      "preferred": false
     }
    ]
@@ -340,7 +328,7 @@
    "target_price": 6000,
    "offers": [
     {
-     "price": 7704,
+     "price": 7944,
      "airline": "TR",
      "flight_number": "866",
      "destination_airport": "NRT",
@@ -348,7 +336,7 @@
      "return_at": "2027-02-25T19:45:00+09:00",
      "transfers": 0,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE2102TYO25021?t=TR18031926001803207300000185TPENRT18035847001803596100000250NRTTPE_cbb3d54737e7e7420d9edf6c761e1906_19103&search_date=30122026&expected_price_uuid=01a2c4e3-8ae4-8040-6ff0-2d5a9626583f&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dr05kS__i8-zt8keBt0p8A&expected_price_source=share&expected_price_currency=twd&expected_price=7704",
+     "link": "https://www.aviasales.com/search/TPE2102TYO25021?t=TR18031926001803207300000185TPENRT18035847001803596100000250NRTTPE_cbb3d54737e7e7420d9edf6c761e1906_19678&search_date=30122026&expected_price_uuid=01a2c65b-ffed-8040-abe5-eb51ec1b1227&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dr05kS__i8-zt8keBt0p8A&expected_price_source=share&expected_price_currency=twd&expected_price=7944",
      "preferred": false
     },
     {
@@ -388,7 +376,7 @@
      "preferred": false
     },
     {
-     "price": 10983,
+     "price": 10996,
      "airline": "TR",
      "flight_number": "866",
      "destination_airport": "NRT",
@@ -396,7 +384,7 @@
      "return_at": "2027-03-01T12:10:00+09:00",
      "transfers": 0,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE2502TYO01031?t=TR18035382001803552900000185TPENRT18039030001803914100000245NRTTPE_760a8b67629f6331f38450d16a46a273_27242&search_date=30122026&expected_price_uuid=01a2c50e-f76d-8030-6cca-71563d02364b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DbHCm52lSAnxd48fLGCTVw&expected_price_source=share&expected_price_currency=twd&expected_price=10983",
+     "link": "https://www.aviasales.com/search/TPE2502TYO01031?t=TR18035382001803552900000185TPENRT18039030001803914100000245NRTTPE_760a8b67629f6331f38450d16a46a273_27242&search_date=30122026&expected_price_uuid=01a2c50e-f76d-8030-6cca-71563d02364b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DbHCm52lSAnxd48fLGCTVw&expected_price_source=share&expected_price_currency=twd&expected_price=10996",
      "preferred": false
     },
     {
@@ -409,6 +397,18 @@
      "transfers": 0,
      "return_transfers": 0,
      "link": "https://www.aviasales.com/search/TPE0702TYO13021?t=IT18020103001802025000000185TPENRT18024948001802505300000235HNDTPE_b1bd49862c48231e950b5d792260afe5_29359&search_date=25122026&expected_price_uuid=01a2ab78-f354-8040-60be-de3d8c22ce36&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Zxo8mDWjaH3ubRUNhDu4hg&expected_price_source=share&expected_price_currency=twd&expected_price=11814",
+     "preferred": false
+    },
+    {
+     "price": 12804,
+     "airline": "MM",
+     "flight_number": "860",
+     "destination_airport": "HND",
+     "departure_at": "2027-02-06T20:55:00+08:00",
+     "return_at": "2027-02-13T05:00:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE0602TYO13021?t=IT18019473001801961400000175TPEHND18024948001802505300000235HNDTPE_9c6c1494eee306ff6a7da8a386e7ed9f_31720&search_date=30122026&expected_price_uuid=01a2c627-5a45-8040-608f-9b53aa573a70&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9ReyPeaPjyG7Raxu5t2uBw&expected_price_source=share&expected_price_currency=twd&expected_price=12804",
      "preferred": false
     },
     {
@@ -505,15 +505,15 @@
    "target_price": 6000,
    "offers": [
     {
-     "price": 8549,
-     "airline": "IT",
-     "flight_number": "202",
+     "price": 7745,
+     "airline": "GK",
+     "flight_number": "014",
      "destination_airport": "NRT",
-     "departure_at": "2027-05-19T14:25:00+08:00",
-     "return_at": "2027-05-25T22:10:00+09:00",
+     "departure_at": "2027-05-19T13:10:00+08:00",
+     "return_at": "2027-05-25T05:25:00+09:00",
      "transfers": 0,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE1905TYO25051?t=MM18107367001810751700000190TPENRT18112830001811293200000230NRTTPE_dc7bc1f6d0495f47b074a44694069f03_21245&search_date=24122026&expected_price_uuid=01a2a990-8df3-8040-2af6-37a1b59247a1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=coxpTnoq6QfFtkLH1BqVJQ&expected_price_source=share&expected_price_currency=twd&expected_price=8549",
+     "link": "https://www.aviasales.com/search/TPE1905TYO25051?t=IT18107322001810748100000205TPENRT18112227001811232000000215HNDTPE_b9be19baf196387c58f94c8dc3eabcfd_19188&search_date=30122026&expected_price_uuid=01a2c6ae-5a3b-8040-6492-4eb0c89187d6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n4JBF3Z_nRKbusA6ODwZ4g&expected_price_source=share&expected_price_currency=twd&expected_price=7745",
      "preferred": false
     },
     {
@@ -564,7 +564,7 @@
    "target_price": 6000,
    "offers": [
     {
-     "price": 8757,
+     "price": 8766,
      "airline": "IT",
      "flight_number": "216",
      "destination_airport": "HND",
@@ -572,7 +572,7 @@
      "return_at": "2027-06-04T05:25:00+09:00",
      "transfers": 0,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE0106TYO04061?t=IT18118086001811823900000195TPEHND18120867001812096000000215HNDTPE_86b46ab36715ec4de84bb8936d8e7743_21718&search_date=30122026&expected_price_uuid=01a2c55b-80f7-8030-64e7-d4732783e95b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CigmXY_hUtndXJ56iLPsqA&expected_price_source=share&expected_price_currency=twd&expected_price=8757",
+     "link": "https://www.aviasales.com/search/TPE0106TYO04061?t=IT18118086001811823900000195TPEHND18120867001812096000000215HNDTPE_86b46ab36715ec4de84bb8936d8e7743_21718&search_date=30122026&expected_price_uuid=01a2c55b-80f7-8030-64e7-d4732783e95b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CigmXY_hUtndXJ56iLPsqA&expected_price_source=share&expected_price_currency=twd&expected_price=8766",
      "preferred": false
     }
    ]
@@ -623,7 +623,7 @@
      "preferred": false
     },
     {
-     "price": 10892,
+     "price": 11040,
      "airline": "TR",
      "flight_number": "874",
      "destination_airport": "NRT",
@@ -631,7 +631,7 @@
      "return_at": "2027-08-07T05:25:00+09:00",
      "transfers": 0,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE3107TYO07081?t=IT18170478001817064000000210TPENRT18176163001817625600000215HNDTPE_30fe7ca0327ef403e6db90bf2a581186_27011&search_date=30122026&expected_price_uuid=01a2c4d3-9848-8040-a818-5758f08e7bd2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yewSKrFQR_VnP2068PeHZA&expected_price_source=share&expected_price_currency=twd&expected_price=10892",
+     "link": "https://www.aviasales.com/search/TPE3107TYO07081?t=IT18170478001817064000000210TPENRT18176163001817625600000215HNDTPE_30fe7ca0327ef403e6db90bf2a581186_27350&search_date=30122026&expected_price_uuid=01a2c613-1cca-8040-6ff4-389bc6da290c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yewSKrFQR_VnP2068PeHZA&expected_price_source=share&expected_price_currency=twd&expected_price=11040",
      "preferred": false
     }
    ]
@@ -702,7 +702,7 @@
    "target_price": 6000,
    "offers": [
     {
-     "price": 12086,
+     "price": 11909,
      "airline": "MF",
      "flight_number": "884",
      "destination_airport": "NRT",
@@ -710,7 +710,7 @@
      "return_at": "2027-11-22T17:20:00+09:00",
      "transfers": 1,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE1711TYO22111?t=SL18264843001826545200000955TSAFOCNRT18269040001826915100000245NRTTPE_46149f97588d68bfef006ef01e7a1df4_29996&search_date=29122026&expected_price_uuid=01a2bfb9-4054-8040-a38b-85ab7ea5bd28&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fP-4-lVpVygTK_7mvPB3Sw&expected_price_source=share&expected_price_currency=twd&expected_price=12086",
+     "link": "https://www.aviasales.com/search/TPE1711TYO22111?t=SL18264843001826545200000955TSAFOCNRT18269040001826915100000245NRTTPE_46149f97588d68bfef006ef01e7a1df4_29504&search_date=30122026&expected_price_uuid=01a2c649-0faa-8040-2f5d-5fa9c793149a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fP-4-lVpVygTK_7mvPB3Sw&expected_price_source=share&expected_price_currency=twd&expected_price=11909",
      "preferred": false
     }
    ]
@@ -756,7 +756,7 @@
      11500
     ]
    },
-   "checked_at": "2026-12-29T22:57+08:00",
+   "checked_at": "2026-12-30T22:15+08:00",
    "source": "google",
    "offers": [
     {
@@ -788,7 +788,7 @@
      "preferred": false
     },
     {
-     "price": 10366,
+     "price": 10357,
      "airline": "泰國獅航",
      "flight_number": "SL 396",
      "destination_airport": "KIX",
@@ -830,20 +830,6 @@
      "preferred": false
     },
     {
-     "price": 13416,
-     "airline": "泰越捷航空",
-     "flight_number": "VZ 566",
-     "destination_airport": "KIX",
-     "departure_at": "2027-07-29T07:45",
-     "return_at": "2027-08-05",
-     "transfers": 0,
-     "return_transfers": null,
-     "duration_min": 160,
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhowEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDS0lYcgcIARIDSVRNGjASCjIwMjctMDgtMDVqBwgBEgNLSVhqBwgBEgNJVE1yBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
-     "source": "google",
-     "preferred": false
-    },
-    {
      "price": 15569,
      "airline": "亞洲航空",
      "flight_number": "AK 176",
@@ -858,7 +844,7 @@
      "preferred": false
     },
     {
-     "price": 15767,
+     "price": 15769,
      "airline": "國泰航空",
      "flight_number": "CX 564",
      "destination_airport": "KIX",
@@ -872,7 +858,7 @@
      "preferred": false
     },
     {
-     "price": 16379,
+     "price": 16383,
      "airline": "中華航空",
      "flight_number": "CI 172",
      "destination_airport": "KIX",
@@ -886,7 +872,7 @@
      "preferred": false
     },
     {
-     "price": 16494,
+     "price": 16498,
      "airline": "長榮航空",
      "flight_number": "BR 130",
      "destination_airport": "KIX",
@@ -900,7 +886,21 @@
      "preferred": true
     },
     {
-     "price": 16979,
+     "price": 16863,
+     "airline": "中華航空",
+     "flight_number": "CI 156",
+     "destination_airport": "KIX",
+     "departure_at": "2027-07-29T08:15",
+     "return_at": "2027-08-05",
+     "transfers": 0,
+     "return_transfers": null,
+     "duration_min": 165,
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhowEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDS0lYcgcIARIDSVRNGjASCjIwMjctMDgtMDVqBwgBEgNLSVhqBwgBEgNJVE1yBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
+     "source": "google",
+     "preferred": false
+    },
+    {
+     "price": 16983,
      "airline": "長榮航空",
      "flight_number": "BR 178",
      "destination_airport": "KIX",
@@ -914,7 +914,7 @@
      "preferred": true
     },
     {
-     "price": 16979,
+     "price": 16983,
      "airline": "長榮航空",
      "flight_number": "BR 132",
      "destination_airport": "KIX",
@@ -1090,6 +1090,18 @@
      "transfers": 1,
      "return_transfers": 0,
      "link": "https://www.aviasales.com/search/TPE2403OSA29031?t=IT18058983001805996400001575TPECJUKIX18063189001806325800000175KIXTPE_2f1d0d0ba4ac074b854c3b2975acb3a3_24038&search_date=25122026&expected_price_uuid=01a2ad7d-b2dd-8040-2697-07176f88b5d8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=opCzQfElTZsnUENVZUHvLA&expected_price_source=share&expected_price_currency=twd&expected_price=9673",
+     "preferred": false
+    },
+    {
+     "price": 9711,
+     "airline": "VZ",
+     "flight_number": "566",
+     "destination_airport": "KIX",
+     "departure_at": "2027-03-22T07:30:00+08:00",
+     "return_at": "2027-03-27T07:15:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE2203OSA27031?t=MM18057006001805713200000150TPEKIX18061317001806140700000210KIXTPE_cf3107b2343b2d76818c3eac6e8e0a6c_24059&search_date=30122026&expected_price_uuid=01a2c695-018a-8040-6d24-daafa23acfed&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zvyvCy5356ZzsNKMLCruig&expected_price_source=share&expected_price_currency=twd&expected_price=9711",
      "preferred": false
     }
    ]
@@ -1341,7 +1353,7 @@
      13000
     ]
    },
-   "checked_at": "2026-12-29T22:57+08:00",
+   "checked_at": "2026-12-30T22:15+08:00",
    "source": "google",
    "offers": [
     {
@@ -1387,7 +1399,7 @@
      "preferred": false
     },
     {
-     "price": 14138,
+     "price": 14142,
      "airline": "中華航空",
      "flight_number": "CI 128",
      "destination_airport": "FUK",
@@ -1401,7 +1413,7 @@
      "preferred": false
     },
     {
-     "price": 14138,
+     "price": 14142,
      "airline": "中華航空",
      "flight_number": "CI 116",
      "destination_airport": "FUK",
@@ -1415,7 +1427,7 @@
      "preferred": false
     },
     {
-     "price": 15001,
+     "price": 15005,
      "airline": "星宇航空",
      "flight_number": "JX 840",
      "destination_airport": "FUK",
@@ -1429,7 +1441,7 @@
      "preferred": false
     },
     {
-     "price": 15002,
+     "price": 15006,
      "airline": "中華航空",
      "flight_number": "CI 110",
      "destination_airport": "FUK",
@@ -1443,7 +1455,7 @@
      "preferred": false
     },
     {
-     "price": 15736,
+     "price": 15740,
      "airline": "長榮航空",
      "flight_number": "BR 102",
      "destination_airport": "FUK",
@@ -1457,7 +1469,7 @@
      "preferred": true
     },
     {
-     "price": 17830,
+     "price": 17840,
      "airline": "全日空航空",
      "flight_number": "NH 854, NH 239",
      "destination_airport": "FUK",
@@ -1471,7 +1483,7 @@
      "preferred": false
     },
     {
-     "price": 20246,
+     "price": 20250,
      "airline": "長榮航空",
      "flight_number": "BR 106",
      "destination_airport": "FUK",
@@ -1542,6 +1554,18 @@
      "return_transfers": 0,
      "link": "https://www.aviasales.com/search/TPE0501FUK10011?t=IT17991495001799161800000145TPEFUK17995785001799584800000165FUKTPE_6b4066e29d1242d831a052159d9e59f9_22169&search_date=26122026&expected_price_uuid=01a2b0d3-0036-8040-64a2-105d346615d3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QJa1nXFdzbCqA72Oho8wg&expected_price_source=share&expected_price_currency=twd&expected_price=8943",
      "preferred": false
+    },
+    {
+     "price": 10778,
+     "airline": "IT",
+     "flight_number": "232",
+     "destination_airport": "FUK",
+     "departure_at": "2027-01-31T18:20:00+08:00",
+     "return_at": "2027-02-05T16:55:00+09:00",
+     "transfers": 1,
+     "return_transfers": 1,
+     "link": "https://www.aviasales.com/search/TPE3101FUK05021?t=MM18014196001801484400001020TPEOKAFUK18018465001801904100001020FUKOKATPE_1791608482de55cd6d5967bde9241acc_27106&search_date=30122026&expected_price_uuid=01a2c733-b3a2-8040-250b-90d4925646f6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XqTVGHQ8l8lmymhMKKMaHw&expected_price_source=share&expected_price_currency=twd&expected_price=10778",
+     "preferred": false
     }
    ]
   },
@@ -1555,15 +1579,27 @@
    "target_price": 6500,
    "offers": [
     {
-     "price": 9149,
-     "airline": "IT",
-     "flight_number": "720",
+     "price": 9069,
+     "airline": "AK",
+     "flight_number": "1510",
      "destination_airport": "FUK",
-     "departure_at": "2027-02-21T17:00:00+08:00",
-     "return_at": "2027-02-26T13:00:00+09:00",
+     "departure_at": "2027-02-21T12:00:00+08:00",
+     "return_at": "2027-02-26T10:55:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE2102FUK26021?t=IT18032112001803223200000140TPEFUK18036393001803645600000165FUKTPE_210dc4cfab5d5de6eb20539a81edd5ce_22810&search_date=30122026&expected_price_uuid=01a2c734-4890-8040-a287-c21deb350914&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n1vbf0ZkEV5GPxJ9U8X6Rg&expected_price_source=share&expected_price_currency=twd&expected_price=9069",
+     "preferred": false
+    },
+    {
+     "price": 10757,
+     "airline": "AK",
+     "flight_number": "1510",
+     "destination_airport": "FUK",
+     "departure_at": "2027-02-01T12:00:00+08:00",
+     "return_at": "2027-02-06T14:00:00+09:00",
      "transfers": 0,
      "return_transfers": 1,
-     "link": "https://www.aviasales.com/search/TPE2102FUK26021?t=IT18032292001803240000000120TPEFUK18036468001803723600001340FUKOKATPE_e066646a58a62bacce78fce1caffa8a6_22670&search_date=27122026&expected_price_uuid=01a2b57c-2353-8040-682a-1728b53ec13d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cfBc6-kpDctuZ2SuTt3hDw&expected_price_source=share&expected_price_currency=twd&expected_price=9149",
+     "link": "https://www.aviasales.com/search/TPE0102FUK06021?t=AK18014832001801495200000140TPEFUK18019224001801939800000350FUKOKATPE_3fa9c283dc1a15209d9e80eb8fa1bfe4_27055&search_date=30122026&expected_price_uuid=01a2c734-8178-8040-a4aa-fc6cac64a59b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VD7-YJ38QVhF6Q_uNkVqzQ&expected_price_source=share&expected_price_currency=twd&expected_price=10757",
      "preferred": false
     }
    ]
@@ -1704,18 +1740,18 @@
    "depart": "2027-07-29",
    "return": "2027-08-05",
    "insights": {
-    "lowest": 14996,
+    "lowest": 15020,
     "level": "typical",
     "typical_range": [
      12000,
      16000
     ]
    },
-   "checked_at": "2026-12-29T22:57+08:00",
+   "checked_at": "2026-12-30T22:15+08:00",
    "source": "google",
    "offers": [
     {
-     "price": 14996,
+     "price": 15020,
      "airline": "酷航",
      "flight_number": "TR 892",
      "destination_airport": "CTS",
@@ -1743,7 +1779,7 @@
      "preferred": false
     },
     {
-     "price": 18000,
+     "price": 18010,
      "airline": "全日空航空",
      "flight_number": "NH 854, NH 987",
      "destination_airport": "CTS",
@@ -1757,7 +1793,7 @@
      "preferred": false
     },
     {
-     "price": 19000,
+     "price": 19010,
      "airline": "全日空航空",
      "flight_number": "NH 852, NH 81",
      "destination_airport": "CTS",
@@ -1771,7 +1807,7 @@
      "preferred": false
     },
     {
-     "price": 20250,
+     "price": 20260,
      "airline": "全日空航空",
      "flight_number": "NH 852, NH 79",
      "destination_airport": "CTS",
@@ -1785,35 +1821,7 @@
      "preferred": false
     },
     {
-     "price": 21867,
-     "airline": "長榮航空",
-     "flight_number": "BR 166",
-     "destination_airport": "CTS",
-     "departure_at": "2027-07-29T06:55",
-     "return_at": "2027-08-05",
-     "transfers": 0,
-     "return_transfers": null,
-     "duration_min": 240,
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhonEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDQ1RTGicSCjIwMjctMDgtMDVqBwgBEgNDVFNyBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
-     "source": "google",
-     "preferred": true
-    },
-    {
-     "price": 21867,
-     "airline": "長榮航空",
-     "flight_number": "BR 116",
-     "destination_airport": "CTS",
-     "departure_at": "2027-07-29T10:10",
-     "return_at": "2027-08-05",
-     "transfers": 0,
-     "return_transfers": null,
-     "duration_min": 230,
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhonEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDQ1RTGicSCjIwMjctMDgtMDVqBwgBEgNDVFNyBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
-     "source": "google",
-     "preferred": true
-    },
-    {
-     "price": 22497,
+     "price": 21776,
      "airline": "中華航空",
      "flight_number": "CI 130",
      "destination_airport": "CTS",
@@ -1827,7 +1835,35 @@
      "preferred": false
     },
     {
-     "price": 29919,
+     "price": 21895,
+     "airline": "長榮航空",
+     "flight_number": "BR 166",
+     "destination_airport": "CTS",
+     "departure_at": "2027-07-29T06:55",
+     "return_at": "2027-08-05",
+     "transfers": 0,
+     "return_transfers": null,
+     "duration_min": 240,
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhonEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDQ1RTGicSCjIwMjctMDgtMDVqBwgBEgNDVFNyBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
+     "source": "google",
+     "preferred": true
+    },
+    {
+     "price": 21895,
+     "airline": "長榮航空",
+     "flight_number": "BR 116",
+     "destination_airport": "CTS",
+     "departure_at": "2027-07-29T10:10",
+     "return_at": "2027-08-05",
+     "transfers": 0,
+     "return_transfers": null,
+     "duration_min": 230,
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&gl=tw&curr=TWD&tfs=CBwQAhonEgoyMDI3LTA3LTI5agcIARIDVFBFagcIARIDVFNBcgcIARIDQ1RTGicSCjIwMjctMDgtMDVqBwgBEgNDVFNyBwgBEgNUUEVyBwgBEgNUU0FAAUgBcAGYAQE&tfu=EgIIAQ",
+     "source": "google",
+     "preferred": true
+    },
+    {
+     "price": 29923,
      "airline": "星宇航空",
      "flight_number": "JX 850",
      "destination_airport": "CTS",
@@ -2019,7 +2055,7 @@
      10500
     ]
    },
-   "checked_at": "2026-12-29T22:57+08:00",
+   "checked_at": "2026-12-30T22:15+08:00",
    "source": "google",
    "offers": [
     {
@@ -2093,7 +2129,7 @@
      "preferred": false
     },
     {
-     "price": 11953,
+     "price": 11958,
      "airline": "中華航空",
      "flight_number": "CI 122",
      "destination_airport": "OKA",
@@ -2107,7 +2143,7 @@
      "preferred": false
     },
     {
-     "price": 12021,
+     "price": 12026,
      "airline": "長榮航空",
      "flight_number": "BR 186",
      "destination_airport": "OKA",
@@ -2121,7 +2157,7 @@
      "preferred": true
     },
     {
-     "price": 12529,
+     "price": 12534,
      "airline": "中華航空",
      "flight_number": "CI 120",
      "destination_airport": "OKA",
@@ -2135,7 +2171,7 @@
      "preferred": false
     },
     {
-     "price": 12603,
+     "price": 12608,
      "airline": "長榮航空",
      "flight_number": "BR 112",
      "destination_airport": "OKA",
@@ -2149,7 +2185,7 @@
      "preferred": true
     },
     {
-     "price": 13057,
+     "price": 13062,
      "airline": "星宇航空",
      "flight_number": "JX 870",
      "destination_airport": "OKA",
@@ -2198,15 +2234,15 @@
      "preferred": false
     },
     {
-     "price": 6610,
-     "airline": "IT",
-     "flight_number": "232",
+     "price": 6685,
+     "airline": "VZ",
+     "flight_number": "568",
      "destination_airport": "OKA",
-     "departure_at": "2027-01-31T18:20:00+08:00",
+     "departure_at": "2027-01-31T14:45:00+08:00",
      "return_at": "2027-02-06T08:15:00+09:00",
      "transfers": 0,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE3101OKA06021?t=MM18014196001801428000000080TPEOKA18019017001801904100000100OKATPE_e8a3e2dc7790e766c893b46b4252c758_16394&search_date=30122026&expected_price_uuid=01a2c4bb-f79b-8040-ad37-017b54f388d0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ytR8MiDbDikBGsJEJDQTpw&expected_price_source=share&expected_price_currency=twd&expected_price=6610",
+     "link": "https://www.aviasales.com/search/TPE3101OKA06021?t=MM18014067001801415400000085TPEOKA18019017001801904100000100OKATPE_08e20347103538d11dc633cf3a2a8971_16561&search_date=30122026&expected_price_uuid=01a2c5d3-841e-8040-61ec-d63c17607f0b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=itBEV2O1oi8NirfUoiRP0g&expected_price_source=share&expected_price_currency=twd&expected_price=6685",
      "preferred": false
     },
     {
@@ -2222,7 +2258,7 @@
      "preferred": false
     },
     {
-     "price": 7655,
+     "price": 7765,
      "airline": "IT",
      "flight_number": "232",
      "destination_airport": "OKA",
@@ -2230,7 +2266,7 @@
      "return_at": "2027-02-06T08:15:00+09:00",
      "transfers": 0,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE3001OKA06021?t=MM18013332001801341600000080TPEOKA18019017001801904100000100OKATPE_41b4cfdb48fae802984d308a271da046_18987&search_date=30122026&expected_price_uuid=01a2c4b5-1edf-8040-aae0-f1768ddf8ae4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gyraPcQZ9u-HGTRPIwv2QA&expected_price_source=share&expected_price_currency=twd&expected_price=7655",
+     "link": "https://www.aviasales.com/search/TPE3001OKA06021?t=MM18013332001801341600000080TPEOKA18019017001801904100000100OKATPE_41b4cfdb48fae802984d308a271da046_19238&search_date=30122026&expected_price_uuid=01a2c5d3-0737-8040-a28e-bf0863267702&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gyraPcQZ9u-HGTRPIwv2QA&expected_price_source=share&expected_price_currency=twd&expected_price=7765",
      "preferred": false
     }
    ]
@@ -2245,7 +2281,7 @@
    "target_price": 4500,
    "offers": [
     {
-     "price": 4656,
+     "price": 5065,
      "airline": "IT",
      "flight_number": "232",
      "destination_airport": "OKA",
@@ -2253,7 +2289,7 @@
      "return_at": "2027-02-19T09:45:00+09:00",
      "transfers": 0,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE1502OKA19021?t=IT18027156001802724000000080TPEOKA18030303001803032400000095OKATPE_262763f5369b9c1d66ec4f3e61cf6793_11613&search_date=28122026&expected_price_uuid=01a2bd33-f2c2-8040-6957-2d5282a00c17&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0sfJ7NIWukdOE7fvdO5zmg&expected_price_source=share&expected_price_currency=twd&expected_price=4656",
+     "link": "https://www.aviasales.com/search/TPE1502OKA19021?t=IT18027156001802724000000080TPEOKA18030303001803032400000095OKATPE_262763f5369b9c1d66ec4f3e61cf6793_12547&search_date=30122026&expected_price_uuid=01a2c5cc-2bf2-8040-ae64-4417799704bf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0sfJ7NIWukdOE7fvdO5zmg&expected_price_source=share&expected_price_currency=twd&expected_price=5064",
      "preferred": false
     },
     {
@@ -2303,7 +2339,7 @@
    "target_price": 4500,
    "offers": [
     {
-     "price": 6880,
+     "price": 6887,
      "airline": "MM",
      "flight_number": "930",
      "destination_airport": "OKA",
@@ -2311,7 +2347,7 @@
      "return_at": "2027-04-29T10:10:00+09:00",
      "transfers": 0,
      "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE2304OKA29041?t=MM18085035001808513400000105TPEOKA18089934001808995200000090OKATPE_b0946798a3eef91064a728ae2dfb831e_17063&search_date=30122026&expected_price_uuid=01a2c54a-5cf2-8040-6f5c-6ca1b6444cd4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hZgcUJxNKfLSf8Qz4wBgyA&expected_price_source=share&expected_price_currency=twd&expected_price=6880",
+     "link": "https://www.aviasales.com/search/TPE2304OKA29041?t=MM18085035001808513400000105TPEOKA18089934001808995200000090OKATPE_b0946798a3eef91064a728ae2dfb831e_17063&search_date=30122026&expected_price_uuid=01a2c54a-5cf2-8040-6f5c-6ca1b6444cd4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hZgcUJxNKfLSf8Qz4wBgyA&expected_price_source=share&expected_price_currency=twd&expected_price=6887",
      "preferred": false
     }
    ]
@@ -2451,7 +2487,7 @@
      13500
     ]
    },
-   "checked_at": "2026-12-29T22:57+08:00",
+   "checked_at": "2026-12-30T22:15+08:00",
    "source": "google",
    "offers": [
     {
@@ -2483,7 +2519,7 @@
      "preferred": false
     },
     {
-     "price": 13969,
+     "price": 13972,
      "airline": "中華航空",
      "flight_number": "CI 150",
      "destination_airport": "NGO",
@@ -2497,7 +2533,7 @@
      "preferred": false
     },
     {
-     "price": 15447,
+     "price": 15448,
      "airline": "國泰航空",
      "flight_number": "CX 530",
      "destination_airport": "NGO",
@@ -2511,7 +2547,7 @@
      "preferred": false
     },
     {
-     "price": 17185,
+     "price": 17188,
      "airline": "中華航空",
      "flight_number": "CI 154",
      "destination_airport": "NGO",
@@ -2525,7 +2561,7 @@
      "preferred": false
     },
     {
-     "price": 17937,
+     "price": 17948,
      "airline": "全日空航空",
      "flight_number": "NH 854, NH 493",
      "destination_airport": "NGO",
@@ -2539,7 +2575,7 @@
      "preferred": false
     },
     {
-     "price": 17964,
+     "price": 17974,
      "airline": "全日空航空",
      "flight_number": "NH 852, NH 85",
      "destination_airport": "NGO",
@@ -2553,7 +2589,7 @@
      "preferred": false
     },
     {
-     "price": 22945,
+     "price": 22948,
      "airline": "星宇航空",
      "flight_number": "JX 838",
      "destination_airport": "NGO",
@@ -2756,17 +2792,17 @@
   }
  ],
  "api_usage": {
-  "checked_at": "2026-12-30T14:12+08:00",
+  "checked_at": "2026-12-30T22:15+08:00",
   "serpapi": {
    "plan_name": "Free Plan",
    "plan_renewal_date": "2027-01-18",
    "searches_per_month": 250,
-   "plan_searches_left": 176,
-   "this_month_usage": 74,
+   "plan_searches_left": 171,
+   "this_month_usage": 79,
    "extra_credits": 0,
    "account_rate_limit_per_hour": 250
   },
-  "serpapi_calls_this_run": 0,
+  "serpapi_calls_this_run": 6,
   "serpapi_planned_per_month": 180,
   "travelpayouts_calls_this_run": 72
  }
