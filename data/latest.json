@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T14:01+08:00",
+ "updated_at": "2027-01-02T21:36+08:00",
  "currency": "twd",
  "routes": [
   {
@@ -315,6 +315,18 @@
    "kind": "month",
    "target_price": 6000,
    "offers": [
+    {
+     "price": 9602,
+     "airline": "GK",
+     "flight_number": "016",
+     "destination_airport": "NRT",
+     "departure_at": "2027-03-02T16:50:00+08:00",
+     "return_at": "2027-03-07T19:00:00+09:00",
+     "transfers": 0,
+     "return_transfers": 1,
+     "link": "https://www.aviasales.com/search/TPE0203TYO07031?t=GK18040062001804021200000190TPENRT18044460001804496100000895NRTOKATPE_7c3c2d9566315a87642a888601670ab7_24291&search_date=02012027&expected_price_uuid=01a2d64a-b092-8040-2499-800d7db83cfa&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XFVH-5qFbpcUDgqcW_kvjQ&expected_price_source=share&expected_price_currency=twd&expected_price=9602",
+     "preferred": false
+    },
     {
      "price": 9930,
      "airline": "MM",
@@ -1473,6 +1485,18 @@
    "target_price": 6500,
    "offers": [
     {
+     "price": 10429,
+     "airline": "TW",
+     "flight_number": "664",
+     "destination_airport": "FUK",
+     "departure_at": "2027-04-13T02:00:00+08:00",
+     "return_at": "2027-04-17T16:20:00+09:00",
+     "transfers": 1,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE1304FUK17041?t=AK18075816001807640700000925TPETAEFUK18079788001807984200000150FUKTPE_269ed03ac6aad741d506eeb457c7fd1c_26382&search_date=02012027&expected_price_uuid=01a2d617-c087-8040-230e-f70938337c55&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wKZkSfzolF7ftEuEBH_0-Q&expected_price_source=share&expected_price_currency=twd&expected_price=10429",
+     "preferred": false
+    },
+    {
      "price": 15535,
      "airline": "BR",
      "flight_number": "867",
@@ -1494,7 +1518,20 @@
    "label": "2027-05",
    "kind": "month",
    "target_price": 6500,
-   "offers": []
+   "offers": [
+    {
+     "price": 9632,
+     "airline": "AK",
+     "flight_number": "1510",
+     "destination_airport": "FUK",
+     "departure_at": "2027-05-26T12:00:00+08:00",
+     "return_at": "2027-05-30T16:20:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE2605FUK30051?t=AK18113328001811344800000140TPEFUK18116940001811699400000150FUKTPE_47a6d1cf5b285a65d6da0a92f6484a16_24367&search_date=02012027&expected_price_uuid=01a2d615-4436-8040-2b76-1b4bc1cddd9e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8agwzgWRmajA99XSrUDIYA&expected_price_source=share&expected_price_currency=twd&expected_price=9632",
+     "preferred": false
+    }
+   ]
   },
   {
    "key": "TPE-FUK-2027-06",
@@ -1504,7 +1541,20 @@
    "label": "2027-06",
    "kind": "month",
    "target_price": 6500,
-   "offers": []
+   "offers": [
+    {
+     "price": 10468,
+     "airline": "Z2",
+     "flight_number": "127",
+     "destination_airport": "FUK",
+     "departure_at": "2027-06-07T21:55:00+08:00",
+     "return_at": "2027-06-11T16:20:00+09:00",
+     "transfers": 1,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE0706FUK11061?t=5J18124053001812481200001205TPEMNLFUK18127308001812736200000150FUKTPE_2b85527b0ab31b222d88668da7cc021d_26482&search_date=02012027&expected_price_uuid=01a2d694-3fbe-8040-af0d-6f90bf6db859&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dQNR3rZ_Pv9GPi9hsBjUCw&expected_price_source=share&expected_price_currency=twd&expected_price=10468",
+     "preferred": false
+    }
+   ]
   },
   {
    "key": "TPE-FUK-2027-07",
@@ -2139,18 +2189,6 @@
    "target_price": 4500,
    "offers": [
     {
-     "price": 5379,
-     "airline": "MM",
-     "flight_number": "930",
-     "destination_airport": "OKA",
-     "departure_at": "2027-05-11T18:05:00+08:00",
-     "return_at": "2027-05-18T08:10:00+09:00",
-     "transfers": 0,
-     "return_transfers": 0,
-     "link": "https://www.aviasales.com/search/TPE1105OKA18051?t=MM18100587001810068600000105TPEOKA18106278001810629900000095OKATPE_5512ee8284cc2ae6fe66a4decdaea6e0_13328&search_date=26122026&expected_price_uuid=01a2b235-ad3e-8040-a846-32362cb9f3cb&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EsZaICj-r59VuPCndaydAw&expected_price_source=share&expected_price_currency=twd&expected_price=5379",
-     "preferred": false
-    },
-    {
      "price": 5450,
      "airline": "MM",
      "flight_number": "930",
@@ -2196,7 +2234,20 @@
    "label": "2027-06",
    "kind": "month",
    "target_price": 4500,
-   "offers": []
+   "offers": [
+    {
+     "price": 5624,
+     "airline": "MM",
+     "flight_number": "930",
+     "destination_airport": "OKA",
+     "departure_at": "2027-06-07T18:05:00+08:00",
+     "return_at": "2027-06-11T08:10:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE0706OKA11061?t=MM18123915001812401400000105TPEOKA18127014001812703500000095OKATPE_59bd8b481e3c7427cdcac133ee86324f_14227&search_date=02012027&expected_price_uuid=01a2d695-0350-8040-6404-6faaded21bb6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RQzoeFahM78tLYkfkHVFcA&expected_price_source=share&expected_price_currency=twd&expected_price=5624",
+     "preferred": false
+    }
+   ]
   },
   {
    "key": "TPE-OKA-2027-07",
@@ -2246,7 +2297,20 @@
    "label": "2027-11",
    "kind": "month",
    "target_price": 4500,
-   "offers": []
+   "offers": [
+    {
+     "price": 11705,
+     "airline": "BR",
+     "flight_number": "186",
+     "destination_airport": "OKA",
+     "departure_at": "2027-11-01T16:50:00+08:00",
+     "return_at": "2027-11-04T10:15:00+09:00",
+     "transfers": 0,
+     "return_transfers": 0,
+     "link": "https://www.aviasales.com/search/TPE0111OKA04111?t=BR18250878001825096200000080TPEOKA18253233001825325700000100OKATPE_458d7932754f5de1d78ef6c17f5d33c5_29610&search_date=02012027&expected_price_uuid=01a2d5dc-6885-8030-2520-9eda8ea23224&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=YmIZvgxe-u6BbdRxn5yamg&expected_price_source=share&expected_price_currency=twd&expected_price=11705",
+     "preferred": true
+    }
+   ]
   },
   {
    "key": "TPE-OKA-2027-12",
@@ -2578,7 +2642,7 @@
   }
  ],
  "api_usage": {
-  "checked_at": "2027-01-02T14:01+08:00",
+  "checked_at": "2027-01-02T21:36+08:00",
   "serpapi": {
    "plan_name": "Free Plan",
    "plan_renewal_date": "2027-01-18",
